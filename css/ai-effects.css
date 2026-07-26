@@ -1,0 +1,272 @@
+/* ============================================================
+   AI Visual Effects Layer — Praveen Agrawal Portfolio
+   Neural aesthetics: particles, glows, gradients, glass
+   ============================================================ */
+
+/* ---------- Ambient glow orbs (fixed, behind everything) ---------- */
+.ai-orb {
+  position: fixed;
+  border-radius: 50%;
+  filter: blur(90px);
+  pointer-events: none;
+  z-index: 0;
+  opacity: 0.35;
+  animation: orbDrift 22s ease-in-out infinite alternate;
+}
+.ai-orb-1 {
+  width: 480px; height: 480px;
+  background: radial-gradient(circle, rgba(255,189,57,0.22), transparent 70%);
+  top: -140px; right: -120px;
+}
+.ai-orb-2 {
+  width: 420px; height: 420px;
+  background: radial-gradient(circle, rgba(99,102,241,0.25), transparent 70%);
+  bottom: 10%; left: -160px;
+  animation-delay: -11s;
+}
+@keyframes orbDrift {
+  0%   { transform: translate(0, 0) scale(1); }
+  50%  { transform: translate(-40px, 50px) scale(1.12); }
+  100% { transform: translate(30px, -40px) scale(0.95); }
+}
+
+/* Sections sit above orbs */
+section, nav, footer { position: relative; z-index: 1; }
+
+/* ---------- Hero: neural particle canvas ---------- */
+#neural-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  pointer-events: none;
+}
+.hero { position: relative; overflow: hidden; }
+.hero .container { position: relative; z-index: 2; }
+
+/* ---------- Hero name: animated AI gradient text ---------- */
+.hero-name {
+  background: linear-gradient(100deg, #f8fafc 20%, #ffbd39 45%, #ff8c42 55%, #f8fafc 80%);
+  background-size: 220% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: gradientSweep 5.5s linear infinite;
+}
+@keyframes gradientSweep {
+  to { background-position: 220% center; }
+}
+
+/* ---------- Typing line: terminal feel with blinking cursor ---------- */
+#typing-animation {
+  font-family: 'SFMono-Regular', Consolas, Menlo, monospace;
+  position: relative;
+}
+#typing-animation::before {
+  content: '> ';
+  color: #22d3ee;
+  font-weight: 700;
+}
+#typing-animation::after {
+  content: '▊';
+  color: #ffbd39;
+  animation: cursorBlink 0.85s steps(1) infinite;
+  margin-left: 2px;
+}
+@keyframes cursorBlink { 50% { opacity: 0; } }
+
+/* ---------- Hero portrait: neural frame glow ---------- */
+.hero-poster {
+  position: relative;
+  border: 1px solid rgba(255,189,57,0.35) !important;
+  box-shadow:
+    0 0 0 1px rgba(255,189,57,0.12),
+    0 0 45px rgba(255,189,57,0.14),
+    0 0 90px rgba(99,102,241,0.12),
+    0 25px 70px rgba(0,0,0,0.65) !important;
+  animation: portraitPulse 4.5s ease-in-out infinite;
+}
+@keyframes portraitPulse {
+  0%, 100% { box-shadow: 0 0 0 1px rgba(255,189,57,0.12), 0 0 45px rgba(255,189,57,0.14), 0 0 90px rgba(99,102,241,0.12), 0 25px 70px rgba(0,0,0,0.65); }
+  50%      { box-shadow: 0 0 0 1px rgba(255,189,57,0.28), 0 0 70px rgba(255,189,57,0.26), 0 0 130px rgba(99,102,241,0.22), 0 25px 70px rgba(0,0,0,0.65); }
+}
+
+/* ---------- Hero stats: glass chips with glow numbers ---------- */
+.hero-stats .stat {
+  background: rgba(15, 23, 42, 0.55);
+  border: 1px solid rgba(255,189,57,0.18);
+  border-radius: 12px;
+  padding: 14px 20px;
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+.hero-stats .stat:hover {
+  transform: translateY(-4px);
+  border-color: rgba(255,189,57,0.55);
+  box-shadow: 0 8px 30px rgba(255,189,57,0.15);
+}
+.hero-stats .stat .num {
+  text-shadow: 0 0 22px rgba(255,189,57,0.45);
+}
+
+/* ---------- Glass cards everywhere ---------- */
+.resume-wrap,
+.blog-entry {
+  background: rgba(15, 23, 42, 0.62) !important;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(148, 163, 184, 0.12);
+  position: relative;
+}
+
+/* Animated border glow sweep on hover */
+.resume-wrap::before,
+.blog-entry::before {
+  content: '';
+  position: absolute;
+  inset: -1px;
+  border-radius: inherit;
+  padding: 1px;
+  background: linear-gradient(120deg, transparent 20%, rgba(255,189,57,0.7) 50%, rgba(99,102,241,0.7) 65%, transparent 85%);
+  background-size: 300% 300%;
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  animation: borderSweep 3.5s linear infinite;
+  pointer-events: none;
+}
+.resume-wrap:hover::before,
+.blog-entry:hover::before { opacity: 1; }
+@keyframes borderSweep {
+  to { background-position: 300% 300%; }
+}
+
+/* ---------- Project cards: image overlay + "view" hint ---------- */
+.blog-entry .block-20 { position: relative; }
+.blog-entry .block-20::after {
+  content: 'View Project →';
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(to top, rgba(2,6,23,0.88), rgba(2,6,23,0.35));
+  color: #ffbd39;
+  font-weight: 700;
+  font-size: 0.95rem;
+  letter-spacing: 0.06em;
+  opacity: 0;
+  transition: opacity 0.35s ease;
+}
+.blog-entry:hover .block-20::after { opacity: 1; }
+
+/* ---------- Skill bars: shimmer scan line ---------- */
+.progress { position: relative; overflow: hidden; }
+.progress-bar {
+  position: relative;
+  overflow: hidden;
+  width: 0; /* JS animates to data-width on scroll */
+  transition: width 1.6s cubic-bezier(0.22, 1, 0.36, 1) !important;
+}
+.progress-bar::after {
+  content: '';
+  position: absolute;
+  top: 0; bottom: 0;
+  width: 40%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.45), transparent);
+  animation: barScan 2.2s ease-in-out infinite;
+}
+@keyframes barScan {
+  0%   { left: -45%; }
+  100% { left: 110%; }
+}
+
+/* ---------- Section headings: circuit-node accent ---------- */
+.ftco-section .heading-section h2 {
+  text-shadow: 0 0 30px rgba(255,189,57,0.18);
+}
+.ftco-section .heading-section h2::after {
+  background: linear-gradient(90deg, #ffbd39, #6366f1) !important;
+  box-shadow: 0 0 12px rgba(255,189,57,0.6);
+}
+
+/* ---------- Subtle neural grid on resume + project sections ---------- */
+#resume-section,
+#project-section {
+  background-image:
+    radial-gradient(rgba(148,163,184,0.055) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+/* ---------- Big background titles: outline style ---------- */
+.heading-section .big {
+  -webkit-text-stroke: 1px rgba(148,163,184,0.14);
+  -webkit-text-fill-color: transparent;
+}
+
+/* ---------- Navbar: glow underline + glass on scroll ---------- */
+#ftco-navbar {
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  background: rgba(2, 6, 23, 0.82) !important;
+  border-bottom: 1px solid rgba(255,189,57,0.08);
+  transition: box-shadow 0.4s ease, border-color 0.4s ease;
+}
+#ftco-navbar.nav-glow {
+  border-bottom-color: rgba(255,189,57,0.22);
+  box-shadow: 0 6px 30px rgba(0,0,0,0.45), 0 1px 0 rgba(255,189,57,0.12);
+}
+.navbar-brand {
+  text-shadow: 0 0 18px rgba(255,189,57,0.55);
+}
+
+/* ---------- Buttons: glow pulse on primary ---------- */
+.hero-btns .btn-primary {
+  box-shadow: 0 0 0 rgba(255,189,57,0.4);
+  animation: btnPulse 2.6s ease-in-out infinite;
+  border: none;
+}
+@keyframes btnPulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(255,189,57,0.35); }
+  50%      { box-shadow: 0 0 24px 4px rgba(255,189,57,0.28); }
+}
+.btn { transition: transform 0.25s ease, box-shadow 0.25s ease !important; }
+.btn:hover { transform: translateY(-2px); }
+
+/* ---------- Scroll reveal (JS adds .ai-revealed) ---------- */
+.ai-reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.7s ease, transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.ai-reveal.ai-revealed {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ---------- Counter number glow ---------- */
+.counter-wrap .number {
+  color: #ffbd39;
+  text-shadow: 0 0 24px rgba(255,189,57,0.5);
+  font-weight: 800;
+}
+
+/* ---------- Reduced motion safety ---------- */
+@media (prefers-reduced-motion: reduce) {
+  .ai-orb, .hero-name, .hero-poster,
+  .progress-bar::after, .hero-btns .btn-primary,
+  .resume-wrap::before, .blog-entry::before {
+    animation: none !important;
+  }
+  .ai-reveal { opacity: 1; transform: none; transition: none; }
+}
+
+/* ---------- Mobile: lighter effects ---------- */
+@media (max-width: 768px) {
+  .ai-orb { display: none; }
+  #neural-canvas { opacity: 0.5; }
+}

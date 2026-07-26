@@ -1,0 +1,1082 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<title>Praveen Agrawal — AI Engineer & Full-Stack Developer</title>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+	<meta name="description" content="Praveen Agrawal — AI/ML Engineer and MSc Data Science student at IIIT Lucknow. Building production RAG systems, multi-agent AI platforms, and LLM pipelines.">
+	<meta property="og:title" content="Praveen Agrawal — AI Engineer & Full-Stack Developer">
+	<meta property="og:description" content="AI/ML Engineer specialising in GenAI, LLMs, Agentic AI and RAG pipelines.">
+	<meta property="og:type" content="website">
+
+	<link href="https://fonts.googleapis.com/css?family=Poppins:100,200,300,400,500,600,700,800,900" rel="stylesheet">
+
+	<link rel="stylesheet" href="css/open-iconic-bootstrap.min.css">
+	<link rel="stylesheet" href="css/animate.css">
+
+	<link rel="stylesheet" href="css/owl.carousel.min.css">
+	<link rel="stylesheet" href="css/owl.theme.default.min.css">
+	<link rel="stylesheet" href="css/magnific-popup.css">
+
+	<link rel="stylesheet" href="css/aos.css">
+
+	<link rel="stylesheet" href="css/ionicons.min.css">
+
+	<link rel="stylesheet" href="css/flaticon.css">
+	<link rel="stylesheet" href="css/icomoon.css">
+	<link rel="stylesheet" href="css/style.css">
+	<link rel="stylesheet" href="css/improvements.css">
+	<link rel="stylesheet" href="css/ai-effects.css">
+	<link rel="stylesheet" href="css/chatbot.css">
+
+	<style>
+		/*======================================
+//--//-->   ABOUT
+======================================*/
+
+		.about-mf .box-shadow-full {
+			padding-top: 4rem;
+			padding-bottom: 4rem;
+		}
+
+		.about-mf .about-img {
+			margin-bottom: 2rem;
+		}
+
+		.about-mf .about-img img {
+			margin-left: 10px;
+		}
+
+
+		.skill-mf .progress {
+			/* background-color: #cde1f8; */
+			margin: .5rem 0 1.2rem 0;
+			border-radius: 0;
+			height: .7rem;
+		}
+
+		.skill-mf .progress .progress-bar {
+			height: .7rem;
+			background-color: #ffbd39;
+		}
+
+
+		/* Animation styles */
+		#typing-animation {
+			position: relative;
+			font-size: 30px;
+			font-weight: bold;
+			color: rgb(255, 255, 255);
+			overflow: hidden;
+			white-space: nowrap;
+			animation: typing 3s steps(20, end) infinite;
+		}
+
+		#typing-animation:before {
+			content: "";
+			/* position: absolute; */
+			top: 0;
+			left: 0;
+			width: 0;
+			height: 100%;
+			background-color: #ccc;
+			animation: typing-cursor 0.5s ease-in-out infinite;
+		}
+
+		@keyframes typing {
+			from {
+				width: 0;
+			}
+
+			to {
+				width: 100%;
+			}
+		}
+
+		@keyframes typing-cursor {
+			from {
+				width: 5px;
+			}
+
+			to {
+				width: 0;
+			}
+		}
+
+
+		/* project image zoom effect */
+
+		.zoom-effect {
+			overflow: hidden;
+			transition: transform 0.3s ease-out;
+		}
+
+		.zoom-effect:hover {
+			transform: scale(1.1);
+		}
+
+		/* Fix navbar overlap */
+		#ftco-navbar {
+			background: #020617 !important;
+			position: fixed;
+			top: 0;
+			width: 100%;
+		}
+
+		/* Add padding to the hero section to prevent content from being hidden under the fixed navbar */
+		.hero {
+			margin-top: 70px;
+		}
+
+		/* Mobile adjustment for navbar */
+		@media (max-width: 991.98px) {
+			.hero {
+				margin-top: 0;
+			}
+		}
+
+		/* Navy Blue Theme Overrides */
+		body {
+			background-color: #020617 !important;
+			color: #f8fafc !important;
+		}
+
+		.ftco-section {
+			background-color: #020617 !important;
+		}
+
+		.ftco-navbar-light {
+			background: #020617 !important;
+		}
+
+		.resume-wrap {
+			background: #0f172a !important;
+			border-radius: 10px;
+			padding: 30px;
+			margin-bottom: 30px;
+		}
+
+		.blog-entry {
+			background: #0f172a !important;
+			padding: 20px;
+			border-radius: 12px;
+		}
+
+		.heading-section h2 {
+			color: #f8fafc !important;
+		}
+
+		.heading-section p {
+			color: #94a3b8 !important;
+		}
+
+		.about-mf .box-shadow-full {
+			background-color: #0f172a !important;
+			box-shadow: 0 1px 30px 5px rgba(0, 0, 0, 0.5);
+		}
+
+		.about-info p span {
+			color: #f8fafc !important;
+		}
+
+		.skill-mf span {
+			color: #f8fafc !important;
+		}
+
+		.title-s {
+			color: #f8fafc !important;
+		}
+
+		.counter-wrap .text p .number {
+			color: #ffbd39 !important;
+		}
+
+		.normal-txt {
+			color: #f8fafc !important;
+		}
+
+		footer {
+			background: #020617 !important;
+		}
+
+		/*======================================
+		//--//-->   AI HERO (new)
+		======================================*/
+		.hero {
+			margin-top: 70px;
+			background: radial-gradient(1200px 600px at 80% -10%, rgba(255, 189, 57, .08), transparent 60%), #020617;
+		}
+
+		.hero-row {
+			min-height: calc(100vh - 70px);
+			padding: 40px 0;
+		}
+
+		.hero-img-col {
+			display: flex;
+			justify-content: center;
+			align-items: center;
+		}
+
+		.hero-poster {
+			width: 100%;
+			max-width: 460px;
+			height: auto;
+			border-radius: 16px;
+			box-shadow: 0 25px 70px rgba(0, 0, 0, .65);
+			border: 1px solid rgba(255, 189, 57, .18);
+		}
+
+		.hero-text-col {
+			padding-left: 2.5rem;
+		}
+
+		.hero-text-col .subheading {
+			color: #ffbd39;
+			font-weight: 600;
+			letter-spacing: 2px;
+			text-transform: uppercase;
+			font-size: 14px;
+			display: block;
+			margin-bottom: .5rem;
+		}
+
+		.hero-name {
+			font-size: 3rem;
+			font-weight: 800;
+			color: #f8fafc;
+			margin: 0 0 1rem;
+			line-height: 1.1;
+		}
+
+		.hero-text-col #typing-animation {
+			color: #ffbd39;
+			font-size: 26px;
+		}
+
+		.hero-tagline {
+			color: #94a3b8;
+			font-size: 1.05rem;
+			line-height: 1.75;
+			margin: 1.5rem 0;
+			max-width: 540px;
+		}
+
+		.hero-tagline .hl {
+			color: #ffbd39;
+			font-weight: 600;
+		}
+
+		.hero-stats {
+			display: flex;
+			flex-wrap: wrap;
+			gap: 2rem;
+			margin: 1.75rem 0 2rem;
+		}
+
+		.hero-stats .stat .num {
+			display: block;
+			font-size: 1.9rem;
+			font-weight: 800;
+			color: #ffbd39;
+			line-height: 1;
+		}
+
+		.hero-stats .stat .lbl {
+			font-size: .78rem;
+			color: #94a3b8;
+			text-transform: uppercase;
+			letter-spacing: 1px;
+		}
+
+		.hero-btns .btn {
+			margin: 0 .6rem .6rem 0;
+		}
+
+		@media (max-width: 991.98px) {
+			.hero-text-col {
+				padding-left: 15px;
+				margin-top: 2.5rem;
+				text-align: center;
+			}
+
+			.hero-stats {
+				justify-content: center;
+			}
+
+			.hero-name {
+				font-size: 2.2rem;
+			}
+
+			.hero-poster {
+				max-width: 340px;
+			}
+		}
+
+		/* Certification / research chips */
+		.tag-badge {
+			display: inline-block;
+			background: rgba(255, 189, 57, .12);
+			color: #ffbd39;
+			border: 1px solid rgba(255, 189, 57, .3);
+			border-radius: 20px;
+			padding: 2px 12px;
+			font-size: 12px;
+			font-weight: 600;
+			margin-bottom: 10px;
+		}
+
+		.resume-wrap .tech-stack {
+			color: #64748b !important;
+			font-size: 13px;
+			font-style: italic;
+			margin-bottom: .5rem;
+		}
+	</style>
+
+
+</head>
+
+<body data-spy="scroll" data-target=".site-navbar-target" data-offset="300">
+
+
+	<nav class="navbar navbar-expand-lg navbar-dark ftco_navbar ftco-navbar-light site-navbar-target" id="ftco-navbar">
+		<div class="container">
+			<a class="navbar-brand" href="index.html" style="font-weight:800;letter-spacing:-0.5px;color:#ffbd39!important;font-size:1.3rem;">PA.</a>
+			<button class="navbar-toggler js-fh5co-nav-toggle fh5co-nav-toggle" type="button" data-toggle="collapse"
+				data-target="#ftco-nav" aria-controls="ftco-nav" aria-expanded="false" aria-label="Toggle navigation">
+				<span class="oi oi-menu"></span> Menu
+			</button>
+
+			<div class="collapse navbar-collapse" id="ftco-nav">
+				<ul class="navbar-nav nav ml-auto">
+					<li class="nav-item"><a href="#home-section" class="nav-link"><span>🏠 Home</span></a></li>
+					<li class="nav-item"><a href="#about-section" class="nav-link"><span>ℹ️ About</span></a></li>
+					<li class="nav-item"><a href="#resume-section" class="nav-link"><span>📄 Resume</span></a></li>
+					<li class="nav-item"><a href="#project-section" class="nav-link"><span>💼 Projects</span></a></li>
+					<li class="nav-item"><a href="#contact-section" class="nav-link"><span>📞 Contact</span></a></li>
+				</ul>
+				<div class="nav-extra-links">
+					<a href="https://github.com/agrawalpraveen12" target="_blank" rel="noopener">
+						<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+						GitHub
+					</a>
+					<a href="https://drive.google.com/file/d/1s_waQUhgbtkufaoEe-dLbKPdF8gH3gYN/view?usp=sharing" target="_blank" rel="noopener">
+						<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14,2 14,8 20,8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10,9 9,9 8,9"/></svg>
+						Resume
+					</a>
+				</div>
+			</div>
+		</div>
+	</nav>
+	<section id="home-section" class="hero">
+		<div class="container">
+			<div class="row align-items-center hero-row">
+				<div class="col-lg-6 hero-img-col ftco-animate">
+					<img src="images/hero-web.jpg"
+						alt="Praveen Agrawal — AI Engineer &amp; Full Stack Developer" class="hero-poster">
+				</div>
+				<div class="col-lg-6 hero-text-col ftco-animate">
+					<span class="subheading">AI Engineer &nbsp;·&nbsp; LLMs &nbsp;·&nbsp; Agentic Systems &nbsp;·&nbsp; RAG</span>
+					<h1 class="hero-name">Praveen Agrawal</h1>
+
+					<!-- Element to contain animated typing -->
+					<span id="typing-animation"></span>
+
+					<script>
+						// Initialize the typing animation
+						const typingAnimationElement = document.getElementById('typing-animation');
+
+						// Create an array of typing text
+						const typingTexts = [
+							'AI Engineer & Full Stack Developer   ',
+							'GenAI, LLM & Agentic AI Developer   ',
+							'RAG & Multi-Agent Systems Engineer   ',
+							'MSc. Data Science @ IIIT Lucknow   ',
+						];
+
+						// Create a function to display the typing animation for a given text
+						function playTypingAnimation(text) {
+							for (let i = 0; i < text.length; i++) {
+								setTimeout(() => {
+									typingAnimationElement.textContent += text[i];
+								}, i * 120);
+							}
+							setTimeout(() => {
+								typingAnimationElement.textContent = '';
+								playTypingAnimation(typingTexts[(typingTexts.indexOf(text) + 1) % typingTexts.length]);
+							}, text.length * 120 + 1200);
+						}
+
+						// Start the typing animation loop
+						playTypingAnimation(typingTexts[0]);
+					</script>
+
+					<p class="hero-tagline">I build <span class="hl">AI-powered</span> applications — LLM
+						agents, production RAG systems, and multi-agent platforms that turn ideas into
+						intelligent solutions and create real-world impact.</p>
+
+					<div class="hero-stats">
+						<div class="stat">
+							<span class="num">15+</span>
+							<span class="lbl">AI Projects</span>
+						</div>
+						<div class="stat">
+							<span class="num">3+</span>
+							<span class="lbl">AI/ML Roles</span>
+						</div>
+						<div class="stat">
+							<span class="num">AIR 1080</span>
+							<span class="lbl">IIT JAM 2024</span>
+						</div>
+					</div>
+
+					<div class="hero-btns">
+						<a href="https://www.linkedin.com/in/praveenagrawal220/"
+							class="btn btn-primary py-3 px-4">LinkedIn</a>
+						<a href="https://github.com/agrawalpraveen12"
+							class="btn btn-white btn-outline-white py-3 px-4">GitHub</a>
+						<a href="https://drive.google.com/file/d/1s_waQUhgbtkufaoEe-dLbKPdF8gH3gYN/view?usp=sharing"
+							class="btn btn-primary py-3 px-4">Resume</a>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+
+
+	<section class="ftco-about img ftco-section ftco-no-pb" id="about-section">
+		<div class="container">
+			<div class="row">
+				<div class="row d-flex align-items-stretch">
+					<!-- <div class="row d-flex"> -->
+					<div class="col-md-6 col-lg-5 d-flex">
+						<div class="img-about img d-flex align-items-stretch">
+							<div class="overlay">
+								<div class="row">
+									<div class="col-sm-6 col-md-5">
+										<div class="about-img">
+											<img src="images/about-avatar.jpg" class="img-fluid rounded b-shadow-a" alt="Praveen Agrawal — AI Engineer">
+										</div>
+									</div>
+									<!-- Details next to profile image -->
+									<div class="col-sm-6 col-md-7">
+										<div class="about-info">
+											<p><span class="title-s">Name: </span> <span>Praveen Agrawal</span></p>
+											<p><span class="title-s">Currently Pursuing: </span> <span>MSc Data Science (AI/ML), IIIT Lucknow</span></p>
+											<p><span class="title-s">Institute: </span> <span>Indian Institute of
+													Information Technology, Lucknow</span></p>
+											<p><span class="title-s">Address: </span> <span>Lucknow, India</span></p>
+										</div>
+									</div>
+								</div>
+
+								<div class="skill-mf">
+									<p class="title-s">Skills</p>
+									<span>Python (AI/ML)</span> <span class="pull-right">95%</span>
+									<div class="progress">
+										<div class="progress-bar" role="progressbar" style="width: 95%;"
+											aria-valuenow="95" aria-valuemin="0" aria-valuemax="100"></div>
+									</div>
+
+									<span>Generative AI — LLMs, RAG, Agents</span> <span class="pull-right">92%</span>
+									<div class="progress">
+										<div class="progress-bar" role="progressbar" style="width: 92%"
+											aria-valuenow="92" aria-valuemin="0" aria-valuemax="100"></div>
+									</div>
+
+									<span>LangChain & LangGraph</span> <span class="pull-right">90%</span>
+									<div class="progress">
+										<div class="progress-bar" role="progressbar" style="width: 90%"
+											aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
+									</div>
+
+									<span>Machine Learning & Deep Learning</span> <span class="pull-right">85%</span>
+									<div class="progress">
+										<div class="progress-bar" role="progressbar" style="width: 85%"
+											aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
+									</div>
+
+									<span>NLP & Transformers</span> <span class="pull-right">82%</span>
+									<div class="progress">
+										<div class="progress-bar" role="progressbar" style="width: 82%"
+											aria-valuenow="82" aria-valuemin="0" aria-valuemax="100"></div>
+									</div>
+
+									<span>FastAPI · Docker · PostgreSQL · AWS</span> <span class="pull-right">75%</span>
+									<div class="progress">
+										<div class="progress-bar" role="progressbar" style="width: 75%"
+											aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"></div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+
+					<div class="col-md-6 col-lg-7 pl-lg-5 pb-5">
+						<div class="row justify-content-start pb-3">
+							<div class="col-md-12 heading-section ftco-animate">
+
+								<h1 class="big">About</h1>
+								<h2 class="mb-4">About Me</h2>
+
+								<p>I am Praveen Agrawal, an AI/ML Engineer and MSc Data Science student at IIIT
+									Lucknow, specializing in Generative AI, LLMs, Agentic AI, RAG pipelines, LangChain,
+									and LangGraph. I have a proven track record of building production-grade AI systems —
+									from 13-stage automation pipelines and 24-agent GenAI platforms to hybrid RAG search —
+									using Python, PyTorch, and FastAPI. Backed by a strong Mathematics foundation, I am
+									passionate about shipping scalable, reliable AI that solves real-world problems.
+								</p>
+								<ul class="about-info mt-4 px-md-0 px-2">
+									<li class="d-flex"><span>Profile:</span> <span>AI Engineer & Full Stack
+											Developer</span></li>
+									<li class="d-flex"><span>Domain:</span> <span>Generative AI, Agentic AI, NLP &
+											Deep Learning</span></li>
+									<li class="d-flex"><span>Education:</span> <span>Master of Science (Data
+											Science), IIIT Lucknow</span></li>
+									<li class="d-flex"><span>Programming:</span> <span>Python, SQL</span></li>
+									<li class="d-flex"><span>Tools & Frameworks:</span> <span>LangChain, LangGraph,
+											FastAPI, PyTorch, PostgreSQL, Redis, Elasticsearch, Docker, AWS</span></li>
+									<li class="d-flex"><span>Interest:</span> <span>Agentic AI, RAG Systems,
+											Reinforcement Learning, Research</span></li>
+
+								</ul>
+							</div>
+						</div>
+
+
+						<div class="counter-wrap ftco-animate d-flex mt-md-3">
+							<div class="text">
+								<p class="mb-4">
+									<span class="number" data-number="15">0</span> <span>+</span>
+									<span>&nbsp; Projects completed</span>
+								</p>
+								<p><a href="https://github.com/agrawalpraveen12"
+										class="btn btn-primary py-3 px-3">GitHub</a></p>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+
+
+
+	<section class="ftco-section ftco-no-pb" id="resume-section">
+		<div class="container">
+			<div class="row justify-content-center pb-5">
+				<div class="col-md-10 heading-section text-center ftco-animate">
+					<h1 class="big big-2">Resume</h1>
+					<h2 class="mb-4">Resume</h2>
+					<p>AI Engineer with hands-on experience shipping production-grade GenAI systems — 24-agent LLM platforms, hybrid RAG pipelines, and multi-agent orchestration engines. Currently building at Ooumph AI while pursuing MSc Data Science at IIIT Lucknow. Specialize in LangGraph, LangChain, Groq, and FastAPI. Driven by one goal: turn frontier AI research into reliable, real-world products.</p>
+				</div>
+			</div>
+
+			<div class="row">
+				<h1 class="big-4">Experience</h1>
+				<div class="underline"></div>
+			</div>
+			<br>
+
+			<div class="row">
+				<div class="col-md-6">
+					<div class="resume-wrap ftco-animate">
+						<span class="date">Mar 2026 - Present</span>
+						<h2>AI Engineer</h2>
+						<span class="position">My Ooumph Networks — Lucknow</span>
+						<p class="mt-4">
+						<ul>
+							<li>Architected a 13-stage Bid Management System automating tender ingestion, QCBS evaluation and report generation with multi-LLM fallback (Claude, Groq, GPT-4), ChromaDB RAG, 9 HITL gates and FastAPI JWT/RBAC — cutting analyst time from 6 hours to 8 minutes, validated by 47 automated tests.</li>
+							<li>Built a production multi-agent GenAI platform of 24 role-specialized LLM agents with a pgvector + ChromaDB "BrandBrain", multi-provider failover (OpenAI → Groq → Gemini) and 160+ REST endpoints across a 6-service Docker stack.</li>
+							<li>Developed OOUMPH AI Agent OS — 414 agents across 18 departments at zero API cost using Ollama (LLaMA 3.1/3.2), a Python routing engine with 10/10 test accuracy and OAuth 2.0 Gmail integration.</li>
+						</ul>
+						</p>
+					</div>
+				</div>
+
+				<div class="col-md-6">
+					<div class="resume-wrap ftco-animate">
+						<span class="date">Jan 2026 - Mar 2026</span>
+						<h2>AI/ML Engineer Intern</h2>
+						<span class="position">INAI Worlds — Remote</span>
+						<p class="mt-4">Engineered a 14-stage ML pipeline for DST-to-SVG embroidery conversion.
+						<ul>
+							<li>Handled 10k+ stitches at 0.1mm precision, generating 1024px+ scalable renders with sub-500ms latency.</li>
+							<li>Achieved 95%+ shape detection and 98% transparency detection using OpenCV.</li>
+							<li>Applied 8-cluster K-Means quantization on 16M+ colors, cutting memory by 60% and file size by 40–70% across 10+ FastAPI endpoints.</li>
+						</ul>
+						</p>
+					</div>
+				</div>
+
+				<div class="col-md-6">
+					<div class="resume-wrap ftco-animate">
+						<span class="date">Jul 2025 - Dec 2025</span>
+						<h2>Applied ML Intern</h2>
+						<span class="position">Climate Resilience Observatory (CRO) Lab, UP Government</span>
+						<p class="mt-4">Built ML-based flood forecasting for early disaster warning.
+						<ul>
+							<li>Built XGBoost flood models across 5+ river basins achieving 77% accuracy for inundation-level prediction.</li>
+							<li>Applied SMOTE on 3+ Hindi datasets, reducing class imbalance by ~30%.</li>
+							<li>Delivered end-to-end flood-risk pipelines, cutting critical decision response time by ~25% across 2 districts.</li>
+						</ul>
+						</p>
+					</div>
+				</div>
+
+				<div class="col-md-6">
+					<div class="resume-wrap ftco-animate">
+						<span class="date">Aug 2024 - May 2025</span>
+						<h2>Teaching Assistant</h2>
+						<span class="position">Indian Institute of Information Technology, Lucknow</span>
+						<p class="mt-4">Mentored 60+ students on machine learning and NLP.
+						<ul>
+							<li>Developed ML training notebooks on AWS SageMaker and S3.</li>
+							<li>Fine-tuned BERT and RoBERTa for NER and sentiment analysis.</li>
+							<li>Improved accuracy by 25% through customized mentoring.</li>
+						</ul>
+						</p>
+					</div>
+				</div>
+			</div>
+
+			<br>
+			<br>
+
+			<div class="row">
+				<h1 class="big-4">Education</h1>
+				<div class="underline"></div>
+			</div>
+			<br>
+
+			<div class="row">
+				<div class="col-md-6">
+					<div class="resume-wrap ftco-animate">
+						<span class="date">Aug 2024 - Jun 2026</span>
+						<h2>Master of Science</h2>
+						<h2>(Data Science)</h2>
+						<span class="position">Indian Institute of Information Technology, Lucknow</span>
+						<p class="mt-4">CGPA: 7.69</p>
+					</div>
+				</div>
+
+				<div class="col-md-6">
+					<div class="resume-wrap ftco-animate">
+						<span class="date">2019-2022</span>
+						<h2>Bachelor of Science</h2>
+						<h2>(Mathematics)</h2>
+						<span class="position">Dr. Bhimrao Ambedkar University</span>
+						<p class="mt-4">CGPA: 6.56</p>
+					</div>
+				</div>
+			</div>
+
+			<br>
+			<br>
+
+			<div class="row">
+				<h1 class="big-4">Research &amp; Certifications</h1>
+				<div class="underline"></div>
+			</div>
+			<br>
+
+			<div class="row">
+				<div class="col-md-6">
+					<div class="resume-wrap ftco-animate">
+						<span class="tag-badge">Thesis Paper</span>
+						<h2>Progressive RAG for Hallucination Elimination</h2>
+						<span class="position">MSc Research — IIIT Lucknow</span>
+						<p class="mt-4">
+						<ul>
+							<li>Built a 5-system progressive RAG pipeline reducing hallucination from 61.13% to 0.00% on a 983-question AI/DS benchmark.</li>
+							<li>First empirical proof that advanced retrieval and constrained prompting target independent failure modes and stack (h = 0.7841).</li>
+							<li>Constructed RAGTruth-Eval: a 1,480-question benchmark across 20 AI/ML/DL/GenAI topics.</li>
+							<li><a href="https://drive.google.com/file/d/1e0Fh0kcOxC4kAZ5kzMwP2ajosEtN8kdu/view" target="_blank" rel="noopener" style="color:#ffbd39;font-weight:600;">Read Thesis Paper ↗</a></li>
+						</ul>
+						</p>
+					</div>
+				</div>
+
+				<div class="col-md-6">
+					<div class="resume-wrap ftco-animate">
+						<span class="tag-badge">Certifications</span>
+						<h2>Achievements &amp; Credentials</h2>
+						<span class="position">Competitive Exams &amp; Coursework</span>
+						<p class="mt-4">
+						<ul>
+							<li><strong>IIT JAM 2024:</strong> Achieved AIR 1080 out of 15,000 candidates in Mathematics.</li>
+							<li><strong>IIT Roorkee:</strong> IndiaAI-sponsored Course on Responsible &amp; Trustworthy AI and ML. <a href="https://drive.google.com/file/d/1XnQdDfLY3nO_J64jVm4LHTjv0JXYVSYT/view" target="_blank" rel="noopener" style="color:#ffbd39;font-weight:600;">Certificate ↗</a></li>
+							<li><strong>IIT Guwahati:</strong> Completed Summer Project 2025 on Optimizing Revenue Leakage &amp; Profitability in Hospitality Sector. <a href="https://certificate.givemycertificate.com/c/b5ed4be4-32f5-4a98-a931-609c9899f2de" target="_blank" rel="noopener" style="color:#ffbd39;font-weight:600;">Certificate ↗</a></li>
+						</ul>
+						</p>
+					</div>
+				</div>
+			</div>
+
+			<div class="row justify-content-center mt-5">
+				<div class="col-md-6 text-center ftco-animate">
+					<p><a href="https://drive.google.com/file/d/1s_waQUhgbtkufaoEe-dLbKPdF8gH3gYN/view?usp=sharing"
+							class="btn btn-primary py-4 px-5">Download Resume</a></p>
+				</div>
+			</div>
+		</div>
+	</section>
+
+
+
+	<section class="ftco-section" id="project-section">
+		<div class="container">
+			<div class="row justify-content-center mb-5 pb-5">
+				<div class="col-md-7 heading-section text-center ftco-animate">
+					<h1 class="big big-2">Projects</h1>
+					<h2 class="mb-4">Projects</h2>
+					<p>A selection of my AI &amp; Data Science work — multi-agent systems, production RAG
+						pipelines, LLM fine-tuning and applied ML — built with LangGraph, LLaMA-3.3, FastAPI,
+						Elasticsearch and Next.js. 🌟</p>
+				</div>
+			</div>
+			<div class="row d-flex">
+				<div class="col-md-4 d-flex ftco-animate">
+					<div class="blog-entry justify-content-end">
+						<a href="https://github.com/agrawalpraveen12/Voyager-Agents" target="_blank" rel="noopener" class="block-20 zoom-effect" style="background-image: url('images/ram.png');">
+						</a>
+						<div class="text mt-3 float-right d-block">
+							<h3 class="heading"><a href="https://github.com/agrawalpraveen12/Voyager-Agents" target="_blank" rel="noopener">Voyager-Agents: AI Multi-Agent Trip Planner</a>
+							</h3>
+							<p>Orchestrated 7 parallel LangGraph agents (Research, Weather, Transport, Hotels, Activities, Itinerary) on LLaMA-3.3-70B (Groq). Fused Tavily search, OSRM routing and Open-Meteo forecasts, streaming per-agent progress to a Next.js 14 frontend over SSE.</p>
+						</div>
+					</div>
+				</div>
+				<div class="col-md-4 d-flex ftco-animate">
+					<div class="blog-entry justify-content-end">
+						<a href="https://agrawalpraveen12-autonomous-multimodal-agent.hf.space/static/index.html" target="_blank" rel="noopener" class="block-20 zoom-effect"
+							style="background-image: url('images/multimodal.png');">
+						</a>
+						<div class="text mt-3 float-right d-block">
+							<h3 class="heading"><a href="https://agrawalpraveen12-autonomous-multimodal-agent.hf.space/static/index.html" target="_blank" rel="noopener">Multi-Modal Agentic Orchestration Engine</a></h3>
+							<p>Autonomous agentic system (FastAPI + Vanilla JS) with a LangGraph 4-node state machine routing 7 task types across Text, PDF, Images and Audio. Integrated Groq Vision (50+ language OCR) and Whisper-large-v3 (99+ languages), improving accuracy 35% via clarification loops.
+							</p>
+						</div>
+					</div>
+				</div>
+				<div class="col-md-4 d-flex ftco-animate">
+					<div class="blog-entry justify-content-end">
+						<a href="https://github.com/agrawalpraveen12/Nova-Agent-Orchestrator" target="_blank" rel="noopener" class="block-20 zoom-effect" style="background-image: url('images/RAG.png');">
+						</a>
+						<div class="text mt-3 float-right d-block">
+							<h3 class="heading"><a href="https://github.com/agrawalpraveen12/Nova-Agent-Orchestrator" target="_blank" rel="noopener">Agentic Hybrid RAG System</a></h3>
+							<p>Built a Hybrid RAG pipeline with 92% retrieval accuracy using FastAPI, LangChain, and
+								ChromaDB. Orchestrated Math, Memory, and Web Search tools.</p>
+						</div>
+					</div>
+				</div>
+				<div class="col-md-4 d-flex ftco-animate">
+					<div class="blog-entry justify-content-end">
+						<a href="https://github.com/agrawalpraveen12/Deepfake-Detection-ResNet18" target="_blank" rel="noopener" class="block-20 zoom-effect"
+							style="background-image: url('images/deepfake.png');">
+						</a>
+						<div class="text mt-3 float-right d-block">
+							<h3 class="heading"><a href="https://github.com/agrawalpraveen12/Deepfake-Detection-ResNet18" target="_blank" rel="noopener">Deepfake Detection using ResNet-18</a></h3>
+							<p>Developed a deep learning classifier achieving 94.2% accuracy on 10K facial images.
+								Deployed as a Streamlit app for real-time face detection.</p>
+						</div>
+					</div>
+				</div>
+
+				<div class="col-md-4 d-flex ftco-animate">
+					<div class="blog-entry">
+						<a href="https://github.com/agrawalpraveen12/SpanBERT-Domain-Adaptation-LoRA" target="_blank" rel="noopener" class="block-20 zoom-effect" style="background-image: url('images/finetune.png');">
+						</a>
+						<div class="text mt-3 float-right d-block">
+							<h3 class="heading"><a href="https://github.com/agrawalpraveen12/SpanBERT-Domain-Adaptation-LoRA" target="_blank" rel="noopener">FineTuning SpanBERT for QA</a></h3>
+							<p>Fine-tuned SpanBERT using LoRA on SciQ and custom Data Science QA corpus. Reduced
+								validation loss by 21% while updating only 0.27% of parameters.</p>
+						</div>
+					</div>
+				</div>
+
+				<div class="col-md-4 d-flex ftco-animate">
+					<div class="blog-entry justify-content-end">
+						<a href="https://github.com/agrawalpraveen12/legal-rag-us-tax" target="_blank" rel="noopener" class="block-20 zoom-effect" style="background-image: url('images/legal.png');">
+						</a>
+						<div class="text mt-3 float-right d-block">
+							<h3 class="heading"><a href="https://github.com/agrawalpraveen12/legal-rag-us-tax" target="_blank" rel="noopener">Legal RAG System — US Tax Law Assistant</a></h3>
+							<p>Indexed 101 legal documents into 3,497 chunks in Elasticsearch 8.13 with hybrid BM25 + 768-dim BGE search, RRF fusion and cross-encoder reranking. Achieved 80% Recall@5, 68% MRR and 80% citation accuracy.</p>
+						</div>
+					</div>
+				</div>
+
+				<div class="col-md-4 d-flex ftco-animate">
+					<div class="blog-entry justify-content-end">
+						<a href="https://sarkar-yojana-khoj.vercel.app" target="_blank" rel="noopener" class="block-20 zoom-effect" style="background-image: url('images/sarkar_yojana.png'); background-size: cover; background-position: top center;">
+						</a>
+						<div class="text mt-3 float-right d-block">
+							<h3 class="heading"><a href="https://sarkar-yojana-khoj.vercel.app" target="_blank" rel="noopener">Sarkar Yojana Khoj — Government Scheme Finder</a></h3>
+							<p>Bilingual AI platform to discover 300+ Indian government schemes via Groq LLM (llama-3.1). Supports Hindi + English with live filtering by state, income, caste, and education. Deployed on Vercel.</p>
+						</div>
+					</div>
+				</div>
+
+				<div class="col-md-4 d-flex ftco-animate">
+					<div class="blog-entry justify-content-end">
+						<a href="https://bharat-student-portal.vercel.app" target="_blank" rel="noopener" class="block-20 zoom-effect" style="background-image: url('images/student_portal.png'); background-size: cover; background-position: top center;">
+						</a>
+						<div class="text mt-3 float-right d-block">
+							<h3 class="heading"><a href="https://bharat-student-portal.vercel.app" target="_blank" rel="noopener">Bharat Student Portal — Scholarship Finder</a></h3>
+							<p>Student eligibility platform surfacing 136+ govt exams, scholarships, and yojanas via a 5-step profile wizard. Bilingual (Hindi + English) with state, caste, gender, and age filtering. Live on Vercel.</p>
+						</div>
+					</div>
+				</div>
+
+			</div>
+			<br>
+			<!-- added justify-content-center to center align the last two projects -->
+			<!-- 		<div class="row d-flex justify-content-center">  
+			<div class="col-md-4 d-flex ftco-animate">
+				<div class="blog-entry justify-content-end">
+				<a href="https://github.com/rishabhnmishra/sales_forecasting/tree/main" class="block-20 zoom-effect" style="background-image: url('images/proj_4.jpg');">
+				</a>
+				<div class="text mt-3 float-right d-block">
+  
+				  <h3 class="heading"><a href="https://github.com/rishabhnmishra/sales_forecasting/tree/main">Sales Forecast- Time Series Forecasting</a></h3>
+				  <p>Used multiple machine learning models to forecast sales (retail store) and performed time series analysis.</p>
+				</div>
+			  </div>
+			</div>
+			<div class="col-md-4 d-flex ftco-animate">
+				<div class="blog-entry justify-content-end">
+				<a href="https://github.com/rishabhnmishra/customer_segmentation/blob/main/Customer_Segmentation-final.ipynb" class="block-20 zoom-effect" style="background-image: url('images/proj_5.jpg');">
+				</a>
+				<div class="text mt-3 float-right d-block">
+  
+				  <h3 class="heading"><a href="https://github.com/rishabhnmishra/customer_segmentation/blob/main/Customer_Segmentation-final.ipynb">Customer Segmentation using clustering model</a></h3>
+				  <p>Developed a ML model to give various recommendations of financial products &amp; services on target customer groups.</p> -->
+		</div>
+		</div>
+		</div>
+		</div>
+		</div>
+	</section>
+
+	<section class="ftco-section ftco-no-pt ftco-no-pb ftco-counter img" id="section-counter">
+		<!--       <div class="container">
+		<div class="row d-md-flex align-items-center">
+          <div class="col-md d-flex justify-content-center counter-wrap ftco-animate">
+            <div class="block-18">
+              <div class="text">
+                <strong class="number" data-number="20">0</strong>
+                <span>Achievements</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-md d-flex justify-content-center counter-wrap ftco-animate">
+            <div class="block-18">
+              <div class="text">
+                <strong class="number" data-number="30">0</strong>
+                <span>Projects</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-md d-flex justify-content-center counter-wrap ftco-animate">
+            <div class="block-18">
+              <div class="text">
+                <strong class="number" data-number="1000">0</strong>
+                <span>Mentored Students</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-md d-flex justify-content-center counter-wrap ftco-animate">
+            <div class="block-18">
+              <div class="text">
+                <strong class="number" data-number="500">0</strong>
+                <span>Cups of coffee</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div> -->
+
+		<div class="ftco-section ftco-hireme img margin-top" style="background-image: url(images/bg_1.jpg)">
+			<!-- <div class="container"> -->
+			<div class="row justify-content-center">
+				<div class="col-md-7 ftco-animate text-center">
+					<h2>More projects on<span> Github </span> </h2>
+					<div class="heading">
+						<h4> I thrive on unraveling AI and data science complexities, delving into LLM and GAN
+							advancements to unearth profound data narratives. </h4>
+						<br>
+						<p><a href="https://github.com/agrawalpraveen12" class="btn btn-primary py-3 px-5">GitHub</a>
+						</p>
+					</div>
+				</div>
+			</div>
+			<!-- </div> -->
+		</div>
+	</section>
+
+
+
+	<section class="ftco-section contact-section ftco-no-pb" id="contact-section">
+		<div class="container">
+			<div class="row justify-content-center mb-5 pb-3">
+				<div class="col-md-7 heading-section text-center ftco-animate">
+					<h1 class="big big-2">Contact</h1>
+					<h2 class="mb-4">Contact Me</h2>
+					<p>Below are the details to reach out to me!</p>
+				</div>
+			</div>
+
+			<div class="row d-flex contact-info mb-5">
+				<div class="col-md-6 col-lg-3 d-flex ftco-animate">
+					<div class="align-self-stretch box p-4 text-center">
+						<div class="icon d-flex align-items-center justify-content-center">
+							<span class="icon-map-signs"></span>
+						</div>
+						<h3 class="mb-4">Address</h3>
+						<p>Lucknow, India</p>
+					</div>
+				</div>
+				<div class="col-md-6 col-lg-3 d-flex ftco-animate">
+					<div class="align-self-stretch box p-4 text-center">
+						<div class="icon d-flex align-items-center justify-content-center">
+							<span class="icon-phone2"></span>
+						</div>
+						<h3 class="mb-4">Contact Number</h3>
+						<p><a href="tel://8279929101">+91-8279929101</a></p>
+					</div>
+				</div>
+				<div class="col-md-6 col-lg-3 d-flex ftco-animate">
+					<div class="align-self-stretch box p-4 text-center">
+						<div class="icon d-flex align-items-center justify-content-center">
+							<span class="icon-paper-plane"></span>
+						</div>
+						<h3 class="mb-4">Email Address</h3>
+						<p><a href="mailto:agrawalpraveen9698@gmail.com">agrawalpraveen9698@gmail.com</a></p>
+					</div>
+				</div>
+				<div class="col-md-6 col-lg-3 d-flex ftco-animate">
+					<div class="align-self-stretch box p-4 text-center">
+						<div class="icon d-flex align-items-center justify-content-center">
+							<span class="icon-globe"></span>
+						</div>
+						<h3 class="mb-4">Download Resume</h3>
+						<p><a href="https://drive.google.com/file/d/1s_waQUhgbtkufaoEe-dLbKPdF8gH3gYN/view?usp=sharing">Download
+								Link</a></p>
+						</p>
+					</div>
+				</div>
+
+				<div class="container">
+					<br>
+					<br>
+					<div class="row justify-content-center">
+						<!-- 				<div class="col-md-7 ftco-animate text-center">
+					<h2>Have a<span> Question?  </span> <a href="https://forms.gle/uLaTShUKXraAvHJ77" class="btn btn-primary py-3 px-5">Click Here</a> </h2>
+				</div> -->
+					</div>
+					<br>
+					<ul class="ftco-footer-social list-unstyled d-flex justify-content-center align-items-center mb-0">
+						<li class="ftco-animate normal-txt">Find me on </li>
+						<!-- 					  <li class="ftco-animate"><a href="https://www.youtube.com/@RishabhMishraOfficial"><span class="icon-youtube"></span></a></li> -->
+						<li class="ftco-animate"><a href="https://www.linkedin.com/in/praveenagrawal220/"><span
+									class="icon-linkedin"></span></a></li>
+						<li class="ftco-animate"><a href="https://x.com/agrawalpraveen12"><span
+									class="icon-twitter"></span></a></li>
+						<li class="ftco-animate"><a href="https://github.com/agrawalpraveen12"><span
+									class="icon-github"></span></a></li>
+						<!-- 					  <li class="ftco-animate"><a href="https://www.kaggle.com/divu2001"><span class="icon-kaggle"></span></a></li> -->
+						<!-- 				      <li class="ftco-animate"><a href="https://www.instagram.com/rishabhnmishra/"><span class="icon-instagram"></span></a></li> -->
+					</ul>
+					<br>
+				</div>
+			</div>
+	</section>
+
+
+
+
+	<footer class="ftco-footer ftco-section">
+		<div class="container">
+			<div class="row">
+				<div class="col-md-12 text-center">
+
+					<p><!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
+						<!-- 	Copyright &copy;<script>document.write(new Date().getFullYear());</script> All rights reserved | This template is made with <i class="icon-heart color-danger" aria-hidden="true"></i> by <a href="https://colorlib.com" target="_blank">Colorlib</a> -->
+						<!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
+					</p>
+				</div>
+			</div>
+		</div>
+	</footer>
+
+
+	<!-- Scroll to top -->
+	<button id="scroll-to-top" aria-label="Scroll to top">
+		<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><polyline points="18 15 12 9 6 15"></polyline></svg>
+	</button>
+
+	<!-- loader -->
+	<div id="ftco-loader" class="show fullscreen"><svg class="circular" width="48px" height="48px">
+			<circle class="path-bg" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke="#eeeeee" />
+			<circle class="path" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke-miterlimit="10"
+				stroke="#F96D00" />
+		</svg></div>
+
+
+	<script src="js/jquery.min.js"></script>
+	<script src="js/jquery-migrate-3.0.1.min.js"></script>
+	<script src="js/popper.min.js"></script>
+	<script src="js/bootstrap.min.js"></script>
+	<script src="js/jquery.easing.1.3.js"></script>
+	<script src="js/jquery.waypoints.min.js"></script>
+	<script src="js/jquery.stellar.min.js"></script>
+	<script src="js/owl.carousel.min.js"></script>
+	<script src="js/jquery.magnific-popup.min.js"></script>
+	<script src="js/aos.js"></script>
+	<script src="js/jquery.animateNumber.min.js"></script>
+	<script src="js/scrollax.min.js"></script>
+
+	<script src="js/main.js"></script>
+	<script src="js/ai-effects.js"></script>
+	<script src="js/chatbot.js"></script>
+
+	<script>
+		// Scroll-to-top
+		(function () {
+			var btn = document.getElementById('scroll-to-top');
+			window.addEventListener('scroll', function () {
+				if (window.scrollY > 400) btn.classList.add('visible');
+				else btn.classList.remove('visible');
+			});
+			btn.addEventListener('click', function () {
+				window.scrollTo({ top: 0, behavior: 'smooth' });
+			});
+		})();
+
+		// Active nav link on scroll
+		(function () {
+			var sections = document.querySelectorAll('section[id]');
+			var navLinks = document.querySelectorAll('#ftco-navbar .nav-link');
+			function onScroll() {
+				var scrollY = window.scrollY + 120;
+				sections.forEach(function (sec) {
+					if (scrollY >= sec.offsetTop && scrollY < sec.offsetTop + sec.offsetHeight) {
+						navLinks.forEach(function (a) {
+							a.classList.remove('active');
+							if (a.getAttribute('href') === '#' + sec.id) a.classList.add('active');
+						});
+					}
+				});
+			}
+			window.addEventListener('scroll', onScroll);
+			onScroll();
+		})();
+	</script>
+
+</body>
+
+</html>

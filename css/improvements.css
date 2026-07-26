@@ -1,0 +1,203 @@
+/* ============================================================
+   Portfolio Improvements — Praveen Agrawal
+   ============================================================ */
+
+/* ---------- Tech stack badge strip on project cards ---------- */
+.tech-stack {
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  color: #ffbd39;
+  margin-bottom: 6px;
+  line-height: 1.4;
+  text-transform: uppercase;
+  font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+}
+
+/* ---------- Project card hover glow ---------- */
+.blog-entry {
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+  border-radius: 8px;
+  overflow: hidden;
+}
+.blog-entry:hover {
+  box-shadow: 0 8px 40px rgba(255, 189, 57, 0.18), 0 2px 12px rgba(0,0,0,0.35);
+  transform: translateY(-4px);
+}
+.blog-entry .heading a {
+  transition: color 0.25s ease;
+}
+.blog-entry:hover .heading a {
+  color: #ffbd39 !important;
+}
+
+/* ---------- Skills section: bigger progress bar glow ---------- */
+.progress-bar {
+  position: relative;
+  overflow: visible;
+}
+.progress {
+  border-radius: 4px;
+  background: rgba(255,255,255,0.08);
+  height: 8px !important;
+}
+.progress-bar {
+  border-radius: 4px;
+  background: linear-gradient(90deg, #ffbd39, #ff8c00) !important;
+  box-shadow: 0 0 8px rgba(255, 189, 57, 0.5);
+  transition: width 1.4s cubic-bezier(0.25, 1, 0.5, 1) !important;
+}
+
+/* ---------- Skill text row spacing ---------- */
+.progress-wrap {
+  margin-bottom: 20px;
+}
+
+/* ---------- Experience section: timeline line accent ---------- */
+.resume-wrap {
+  transition: border-left-color 0.3s ease;
+}
+.resume-wrap:hover {
+  border-left-color: #ffbd39 !important;
+}
+.resume-wrap .date {
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+/* ---------- Navbar: active link highlight ---------- */
+#ftco-navbar .nav-link.active,
+#ftco-navbar .nav-link.active:focus {
+  color: #ffbd39 !important;
+  position: relative;
+}
+#ftco-navbar .nav-link.active::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: #ffbd39;
+  border-radius: 1px;
+}
+
+/* ---------- Navbar: resume + GitHub quick links ---------- */
+.nav-extra-links {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-left: 8px;
+}
+.nav-extra-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  padding: 5px 13px;
+  border-radius: 5px;
+  border: 1.5px solid rgba(255,189,57,0.5);
+  color: #ffbd39 !important;
+  transition: background 0.25s ease, border-color 0.25s ease, color 0.25s ease;
+  white-space: nowrap;
+}
+.nav-extra-links a:hover {
+  background: rgba(255,189,57,0.12);
+  border-color: #ffbd39;
+  color: #fff !important;
+  text-decoration: none;
+}
+
+/* ---------- Section headings: subtle underline accent ---------- */
+.ftco-section .heading-section h2 {
+  position: relative;
+  display: inline-block;
+}
+.ftco-section .heading-section h2::after {
+  content: '';
+  display: block;
+  width: 48px;
+  height: 3px;
+  background: #ffbd39;
+  border-radius: 2px;
+  margin: 10px auto 0;
+}
+
+/* ---------- Scroll-to-top button ---------- */
+#scroll-to-top {
+  position: fixed;
+  bottom: 32px;
+  right: 28px;
+  width: 44px;
+  height: 44px;
+  background: #ffbd39;
+  color: #020617;
+  border: none;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 9999;
+  box-shadow: 0 4px 20px rgba(255, 189, 57, 0.4);
+  opacity: 0;
+  transform: translateY(16px);
+  transition: opacity 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+  pointer-events: none;
+}
+#scroll-to-top.visible {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+#scroll-to-top:hover {
+  box-shadow: 0 6px 28px rgba(255, 189, 57, 0.6);
+  background: #fff;
+}
+#scroll-to-top svg {
+  width: 18px;
+  height: 18px;
+  stroke: currentColor;
+  fill: none;
+  stroke-width: 2.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* ---------- About section image: subtle border glow ---------- */
+.about-img img {
+  transition: box-shadow 0.3s ease;
+}
+.about-img img:hover {
+  box-shadow: 0 0 0 3px rgba(255,189,57,0.35), 0 12px 40px rgba(0,0,0,0.4) !important;
+}
+
+/* ---------- Footer: spacing & link hover ---------- */
+.ftco-footer-social li a:hover {
+  color: #ffbd39 !important;
+  transform: translateY(-3px);
+  transition: transform 0.25s ease, color 0.25s ease;
+}
+
+/* ---------- Responsive: hide extra links on small screens ---------- */
+@media (max-width: 768px) {
+  .nav-extra-links {
+    display: none;
+  }
+  .tech-stack {
+    font-size: 0.65rem;
+  }
+}
+
+/* ---------- About portrait: amber glass frame ---------- */
+.about-img img {
+  border: 1px solid rgba(255, 189, 57, 0.35) !important;
+  box-shadow:
+    0 0 0 1px rgba(255, 189, 57, 0.10),
+    0 0 30px rgba(255, 189, 57, 0.12),
+    0 15px 45px rgba(0, 0, 0, 0.55) !important;
+}
