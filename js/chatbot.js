@@ -115,7 +115,7 @@
 	/* ---------------- Groq API ---------------- */
 	/* >>> PASTE KEY HERE <<<  — replace the placeholder below with
 	   your Groq API key (starts with gsk_). Nothing else to change. */
-	var GROQ_KEY = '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';
+	var GROQ_KEY = 'YOUR_GROQ_API_KEY_HERE';
 
 	var GROQ_URL = 'https://api.groq.com/openai/v1/chat/completions';
 	var MODEL = 'llama-3.3-70b-versatile';

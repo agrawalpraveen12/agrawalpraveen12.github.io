@@ -9,6 +9,10 @@
 	<meta property="og:title" content="Praveen Agrawal — AI Engineer & Full-Stack Developer">
 	<meta property="og:description" content="AI/ML Engineer specialising in GenAI, LLMs, Agentic AI and RAG pipelines.">
 	<meta property="og:type" content="website">
+	<meta property="og:url" content="https://agrawalpraveen12.github.io/">
+	<meta property="og:image" content="https://agrawalpraveen12.github.io/images/hero-web.jpg">
+	<link rel="icon" type="image/png" href="images/avatar-chat.png">
+	<link rel="apple-touch-icon" href="images/avatar-chat.png">
 
 	<link href="https://fonts.googleapis.com/css?family=Poppins:100,200,300,400,500,600,700,800,900" rel="stylesheet">
 
@@ -45,7 +49,8 @@
 		}
 
 		.about-mf .about-img img {
-			margin-left: 10px;
+			margin-left: 0;
+			width: 100%;
 		}
 
 
@@ -133,6 +138,13 @@
 		@media (max-width: 991.98px) {
 			.hero {
 				margin-top: 0;
+			}
+		}
+
+		/* Typing text scales down on small screens so it never overflows */
+		@media (max-width: 576px) {
+			.hero .hero-text-col #typing-animation {
+				font-size: 15px;
 			}
 		}
 
@@ -456,13 +468,13 @@
 						<div class="img-about img d-flex align-items-stretch">
 							<div class="overlay">
 								<div class="row">
-									<div class="col-sm-6 col-md-5">
+									<div class="col-sm-6 col-md-6">
 										<div class="about-img">
 											<img src="images/about-avatar.jpg" class="img-fluid rounded b-shadow-a" alt="Praveen Agrawal — AI Engineer">
 										</div>
 									</div>
 									<!-- Details next to profile image -->
-									<div class="col-sm-6 col-md-7">
+									<div class="col-sm-6 col-md-6">
 										<div class="about-info">
 											<p><span class="title-s">Name: </span> <span>Praveen Agrawal</span></p>
 											<p><span class="title-s">Currently Pursuing: </span> <span>MSc Data Science (AI/ML), IIIT Lucknow</span></p>
@@ -742,7 +754,7 @@
 			<div class="row d-flex">
 				<div class="col-md-4 d-flex ftco-animate">
 					<div class="blog-entry justify-content-end">
-						<a href="https://github.com/agrawalpraveen12/Voyager-Agents" target="_blank" rel="noopener" class="block-20 zoom-effect" style="background-image: url('images/ram.png');">
+						<a href="https://github.com/agrawalpraveen12/Voyager-Agents" target="_blank" rel="noopener" class="block-20 zoom-effect" style="background-image: url('images/ram.jpg');">
 						</a>
 						<div class="text mt-3 float-right d-block">
 							<h3 class="heading"><a href="https://github.com/agrawalpraveen12/Voyager-Agents" target="_blank" rel="noopener">Voyager-Agents: AI Multi-Agent Trip Planner</a>
@@ -765,7 +777,7 @@
 				</div>
 				<div class="col-md-4 d-flex ftco-animate">
 					<div class="blog-entry justify-content-end">
-						<a href="https://github.com/agrawalpraveen12/Nova-Agent-Orchestrator" target="_blank" rel="noopener" class="block-20 zoom-effect" style="background-image: url('images/RAG.png');">
+						<a href="https://github.com/agrawalpraveen12/Nova-Agent-Orchestrator" target="_blank" rel="noopener" class="block-20 zoom-effect" style="background-image: url('images/RAG.jpg');">
 						</a>
 						<div class="text mt-3 float-right d-block">
 							<h3 class="heading"><a href="https://github.com/agrawalpraveen12/Nova-Agent-Orchestrator" target="_blank" rel="noopener">Agentic Hybrid RAG System</a></h3>
@@ -777,7 +789,7 @@
 				<div class="col-md-4 d-flex ftco-animate">
 					<div class="blog-entry justify-content-end">
 						<a href="https://github.com/agrawalpraveen12/Deepfake-Detection-ResNet18" target="_blank" rel="noopener" class="block-20 zoom-effect"
-							style="background-image: url('images/deepfake.png');">
+							style="background-image: url('images/deepfake.jpg');">
 						</a>
 						<div class="text mt-3 float-right d-block">
 							<h3 class="heading"><a href="https://github.com/agrawalpraveen12/Deepfake-Detection-ResNet18" target="_blank" rel="noopener">Deepfake Detection using ResNet-18</a></h3>
